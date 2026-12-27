@@ -137,5 +137,9 @@ pyinstaller --noconfirm --onefile --windowed --name LRC2MC main.py
 - **进度条不显示**：进度条是屏幕顶部的 boss 条；确认实体被正常召唤（行为包已启用）。
 - **歌词乱码**：程序已兼容 UTF-8/GBK 读取；如仍乱码，请把 LRC 另存为 UTF-8。
 
+---
+
 ## LRC文件获取推荐
 - **LRC歌词文件获取**可去开源仓库下载电脑版EXE程序--->(https://github.com/jitwxs/163MusicLyrics/)
+
+
