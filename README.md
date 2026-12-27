@@ -138,4 +138,4 @@ pyinstaller --noconfirm --onefile --windowed --name LRC2MC main.py
 - **歌词乱码**：程序已兼容 UTF-8/GBK 读取；如仍乱码，请把 LRC 另存为 UTF-8。
 
 ## LRC文件获取推荐
-- **LRC歌词文件获取**可去(https://github.com/jitwxs/163MusicLyrics)开源仓库下载电脑版EXE程序
+- **LRC歌词文件获取**可去(https://github.com/jitwxs/163MusicLyrics/)开源仓库下载电脑版EXE程序
